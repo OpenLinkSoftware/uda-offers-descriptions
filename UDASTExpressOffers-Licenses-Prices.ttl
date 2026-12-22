@@ -32,7 +32,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-db2-personal-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-db2-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKS-anyos-odbc-db2-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-db2-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-db2-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKS-anyos-odbc-db2-personal-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-db2-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -109,7 +109,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-firebird-personal-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-firebird-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKS-anyos-odbc-firebird-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-firebird-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-firebird-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKS-anyos-odbc-firebird-personal-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-firebird-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -184,7 +184,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-informix-personal-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-informix-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKS-anyos-odbc-informix-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-informix-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-informix-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKS-anyos-odbc-informix-personal-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-informix-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -259,7 +259,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-ing-personal-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-ing-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKS-anyos-odbc-ing-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-ing-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-ing-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKS-anyos-odbc-ing-personal-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-ing-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -334,7 +334,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-presto-personal-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-presto-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKS-anyos-odbc-presto-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-presto-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKS-anyos-odbc-presto-personal-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKS-anyos-odbc-presto-personal-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKS-anyos-odbc-presto-personal-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -405,7 +405,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-db2-department-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-db2-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-db2-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-db2-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-db2-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-db2-department-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-db2-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -476,7 +476,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-db2-workgroup-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-db2-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-db2-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-db2-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-db2-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-db2-workgroup-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-db2-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -547,7 +547,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-firebird-department-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-firebird-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-firebird-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-firebird-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-firebird-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-firebird-department-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-firebird-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -618,7 +618,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-firebird-workgroup-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-firebird-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-firebird-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-firebird-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-firebird-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-firebird-workgroup-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-firebird-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -689,7 +689,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-informix-department-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-informix-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-informix-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-informix-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-informix-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-informix-department-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-informix-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -760,7 +760,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-informix-workgroup-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-informix-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-informix-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-informix-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-informix-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-informix-workgroup-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-informix-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -831,7 +831,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-ing-department-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-ing-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-ing-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-ing-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-ing-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-ing-department-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-ing-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -902,7 +902,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-ing-workgroup-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-ing-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-ing-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-ing-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-ing-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-ing-workgroup-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-ing-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -973,7 +973,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-presto-department-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-presto-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-presto-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-presto-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-presto-department-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-presto-department-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-presto-department-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 
@@ -1044,7 +1044,7 @@
 	schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-presto-workgroup-2019-01%23this> .
 
 <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-presto-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> schema:description "HTML Document Generated via BuyAction for REST-ful listing of Offer: UDAEE-WKSSVR-anyos-odbc-presto-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> ;
-	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-presto-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+	schema:name "HTML Document Generated via BuyAction for  listing of Offer: UDAEE-WKSSVR-anyos-odbc-presto-workgroup-2019-01"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://data.openlinksw.com/oplweb/offer/Offer-UDAEE-WKSSVR-anyos-odbc-presto-workgroup-2019-01#this> schema:mainEntityOfPage <http://virtuoso.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDAEE-WKSSVR-anyos-odbc-presto-workgroup-2019-01%23this&type=buy&mode=u%23this&type=buy&mode=v> .
 

@@ -1411,7 +1411,7 @@
     schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x for deployment on any supported Workstation-class Operating System."@en ;
-    schema:price                       "524.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
+    schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
 
 <http://uda.openlinksw.com/offers/>
