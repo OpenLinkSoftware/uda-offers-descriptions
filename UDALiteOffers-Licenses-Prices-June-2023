@@ -122,7 +122,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Personal License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Microsoft SQL Server and Sybase, for deployment on any supported Workstation-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-sql-personal-2024-02-retail-price#this> ;
     schema:price                       "49.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -133,7 +133,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Microsoft SQL Server and Sybase, for deployment on any supported Workstation-class Operating System."@en ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -144,7 +144,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Workgroup License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Microsoft SQL Server and Sybase, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sql-workgroup-2024-02-retail-price#this> ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -155,7 +155,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Workgroup Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Microsoft SQL Server and Sybase, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "524.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -166,7 +166,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Department License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Microsoft SQL Server and Sybase, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sql-department-2024-02-retail-price#this> ;
     schema:price                       "1312.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -178,7 +178,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Department Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Microsoft SQL Server and Sybase, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "3937.24"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -190,7 +190,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-sql-personal-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-sql-personal-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKS-anyos-sql-personal-2024-02#this> ;
@@ -211,7 +211,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-sql-workgroup-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sql-workgroup-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-sql-workgroup-2024-02#this> ;
@@ -233,7 +233,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-sql-department-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sql-department-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-sql-department-2024-02#this> ;
@@ -355,7 +355,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Personal License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for JDBC Data Sources, for deployment on any supported Workstation-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-jdbc-personal-2024-02-retail-price#this> ;
     schema:price                       "49.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -367,7 +367,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for JDBC Data Sources, for deployment on any supported Workstation-class Operating System."@en ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -379,7 +379,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Workgroup License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for JDBC Data Sources, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-jdbc-workgroup-2024-02-retail-price#this> ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -391,7 +391,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Workgroup Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for JDBC Data Sources, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "524.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -403,7 +403,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Department License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for JDBC Data Sources, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-jdbc-department-2024-02-retail-price#this> ;
     schema:price                       "1312.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -415,7 +415,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Department Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for JDBC Data Sources, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "3937.24"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -429,7 +429,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-jdbc-personal-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-jdbc-personal-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKS-anyos-jdbc-personal-2024-02#this> ;
@@ -450,7 +450,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-jdbc-workgroup-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-jdbc-workgroup-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-jdbc-workgroup-2024-02#this> ;
@@ -471,7 +471,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-jdbc-department-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-jdbc-department-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-jdbc-department-2024-02#this> ;
@@ -500,7 +500,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-inf11-personal-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-inf11-personal-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKS-anyos-inf11-personal-2024-02#this> ;
@@ -541,7 +541,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Personal License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Informix 11.x, for deployment on any supported Workstation-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-inf11-personal-2024-02-retail-price#this> ;
     schema:price                       "49.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -578,7 +578,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Informix 11.x, for deployment on any supported Workstation-class Operating System."@en ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -598,7 +598,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-inf11-department-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-inf11-department-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-inf11-department-2024-02#this> ;
@@ -633,7 +633,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Department License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Informix 11.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-inf11-department-2024-02-retail-price#this> ;
     schema:price                       "1312.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -670,7 +670,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Department Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Informix 11.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "3937.24"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -690,7 +690,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-inf11-workgroup-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-inf11-workgroup-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-inf11-workgroup-2024-02#this> ;
@@ -725,7 +725,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Workgroup License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Informix 11.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-inf11-workgroup-2024-02-retail-price#this> ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -762,7 +762,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Workgroup Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Informix 11.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "524.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -782,7 +782,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-ora12-personal-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-ora12-personal-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKS-anyos-ora12-personal-2024-02#this> ;
@@ -816,7 +816,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Personal License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Oracle 12.x, Oracle 19c and Oracle 21c, for deployment on any supported Workstation-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-ora12-personal-2024-02-retail-price#this> ;
@@ -855,7 +855,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-ora12-personal-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Oracle 12.x, Oracle 19c and Oracle 21c, for deployment on any supported Workstation-class Operating System."@en ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -874,7 +874,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-ora12-department-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-ora12-department-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-ora12-department-2024-02#this> ;
@@ -908,7 +908,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Department License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Oracle 12.x, Oracle 19c and Oracle 21c, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-ora12-department-2024-02-retail-price#this> ;
@@ -947,7 +947,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-ora12-department-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Department Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Oracle 12.x, Oracle 19c and Oracle 21c, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "3937.24"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -966,7 +966,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-ora12-workgroup-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-ora12-workgroup-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-ora12-workgroup-2024-02#this> ;
@@ -1000,7 +1000,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Workgroup License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for Oracle 12.x, Oracle 19c and Oracle 21c, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-ora12-workgroup-2024-02-retail-price#this> ;
@@ -1039,7 +1039,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-ora12-workgroup-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Workgroup Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for Oracle 12.x, Oracle 19c and Oracle 21c, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "524.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1060,7 +1060,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-mys5-personal-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-mys5-personal-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKS-anyos-mys5-personal-2024-02#this> ;
@@ -1094,7 +1094,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Personal License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for MySQL 5.x, for deployment on any supported Workstation-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-mys5-personal-2024-02-retail-price#this> ;
@@ -1131,7 +1131,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-mys5-personal-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for MySQL 5.x, for deployment on any supported Workstation-class Operating System."@en ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1150,7 +1150,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-mys5-department-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-mys5-department-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-mys5-department-2024-02#this> ;
@@ -1184,7 +1184,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Department License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for MySQL 5.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-mys5-department-2024-02-retail-price#this> ;
@@ -1221,7 +1221,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-mys5-department-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Department Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for MySQL 5.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "3937.24"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1240,7 +1240,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-mys5-workgroup-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-mys5-workgroup-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-mys5-workgroup-2024-02#this> ;
@@ -1274,7 +1274,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Workgroup License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for MySQL 5.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-mys5-workgroup-2024-02-retail-price#this> ;
@@ -1311,7 +1311,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-mys5-workgroup-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Workgroup Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for MySQL 5.x, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "524.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1332,7 +1332,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-postgres-personal-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-postgres-personal-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKS-anyos-postgres-personal-2024-02#this> ;
@@ -1366,7 +1366,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Personal License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x for deployment on any supported Workstation-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-postgres-personal-2024-02-retail-price#this> ;
@@ -1408,7 +1408,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-postgres-personal-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x for deployment on any supported Workstation-class Operating System."@en ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1427,7 +1427,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-postgres-department-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-postgres-department-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-postgres-department-2024-02#this> ;
@@ -1461,7 +1461,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Department License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-postgres-department-2024-02-retail-price#this> ;
@@ -1503,7 +1503,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-postgres-department-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Department Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x for deployment on any supported Workstation- or Server-class Operating System" ;
     schema:price                       "3937.24"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1522,7 +1522,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-postgres-workgroup-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-postgres-workgroup-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease9LicenseWKSSVR-anyos-postgres-workgroup-2024-02#this> ;
@@ -1556,7 +1556,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Workgroup License Special Price Specification for UDA 9.x Lite Edition ODBC Driver for PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-postgres-workgroup-2024-02-retail-price#this> ;
@@ -1598,7 +1598,7 @@
 <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-postgres-workgroup-2024-02-retail-price#this>
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2024-02-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Workgroup Software License Retail Price Specification for UDA 9.x Lite Edition ODBC Driver for PostgreSQL 7.x, 8.x, 9.x, 10.x, 11.x, and 12.x for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "524.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1645,7 +1645,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 9.x Lite Edition JDBC Driver for ODBC Data Sources, for deployment on any supported Workstation-class Operating System."@en ;
     schema:price                       "99.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -1663,7 +1663,7 @@
                                        offers:UDALiteOffer ,
                                        offers:UDALiteSpecialOffer ;
     schema:url                         <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-jdbc-odbc-department-2024-02> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:priceSpecification          <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-jdbc-odbc-department-2024-02-special-price#this> ;
     schema:itemOffered                 <http://data.openlinksw.com/oplweb/license/UDALTJDBCRelease8LicenseWKSSVR-anyos-odbc-department-2024-02#this> ;
@@ -1698,7 +1698,7 @@
                                        offers:SpecialUnitPriceSpecification ,
                                        offers:UDALiteSpecialUnitPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software License Special Price Specification: Department License Special Price Specification for UDA 9.x Lite Edition JDBC Driver for ODBC Data Sources, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-jdbc-odbc-department-2024-02-retail-price#this> ;
     schema:price                       "1312.99"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
@@ -1735,7 +1735,7 @@
     a                                  schema:UnitPriceSpecification ,
                                        offers:RetailPriceSpecification ;
     schema:validFrom                   "2019-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
-    schema:validThrough                "2024-10-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+    schema:validThrough                "2026-12-31T23:59:59Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
     schema:name                        "Software Software License Retail Price Specification: Department Software License Retail Price Specification for UDA 9.x Lite Edition JDBC Driver for ODBC Data Sources, for deployment on any supported Workstation- or Server-class Operating System."@en ;
     schema:price                       "3937.24"^^<http://www.w3.org/2001/XMLSchema#decimal> ;
     schema:priceCurrency               "USD"^^<http://www.w3.org/2001/XMLSchema#string> .
