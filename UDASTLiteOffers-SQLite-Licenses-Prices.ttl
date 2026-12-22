@@ -1,0 +1,155 @@
+@prefix gr: <http://purl.org/goodrelations/v1#> .
+@prefix offers: <http://www.openlinksw.com/ontology/offers#> .
+@prefix oplic: <http://www.openlinksw.com/ontology/licenses#> .
+@prefix oplsof: <http://www.openlinksw.com/ontology/software#> .
+@prefix schema: <http://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdrs: <http://www.w3.org/2007/05/powder-s#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://data.openlinksw.com/oplweb/license/UDALTODBCRelease10LicenseWKS-anyos-sqlite-personal-2026-12#this> a schema:Product,
+        oplic:ExpiringLicense,
+        oplic:ProductLicense,
+        oplic:UDASTLiteLicense ;
+    schema:comment "Software License: Personal License (1 year duration, unrestricted CPU cores, 5 sessions) for Lite Edition (Release 10.x) ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    schema:description "Personal License for Lite Edition (Release 10.x) ODBC Driver for SQLite for installation on one (1) host without CPU core restrictions, running a Workstation-class Operating System. Allows five (5) concurrent ODBC data access sessions from licensed host, and is transferable across hosts running supported operating systems, with 1 year duration."@en ;
+    schema:image <https://uda.openlinksw.com/images/udast-basicworkstation-license.png> ;
+    schema:model <http://data.openlinksw.com/oplweb/product/odbc-sqlite-st#this> ;
+    schema:name "Software License: Personal License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    oplic:hasDuration <http://data.openlinksw.com/oplweb/license/License-Duration#annual> ;
+    oplic:hasLicenseCode "sqlite_lt"^^xsd:string ;
+    oplic:hasLicenseFileName "sqlite_lt.lic"^^xsd:string ;
+    oplic:hasMaximumProcessorCores "0"^^xsd:int ;
+    oplic:hasSessions "5"^^xsd:int ;
+    oplic:maxNetworkInstance "1"^^xsd:int ;
+    oplic:partOf <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12#this> ;
+    oplic:productLicenseOf <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionODBCRelease10SQLite#this> ;
+    oplic:serialNumberBroadcast "1"^^xsd:int ;
+    oplsof:hasDataAccessProtocolScope oplsof:DataAccessODBC ;
+    oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
+    oplsof:hasOperatingSystemType oplsof:workstationOS ;
+    skos:altLabel "Personal License"@en ;
+    skos:prefLabel "Software License: Personal License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    wdrs:describedby <> .
+
+<http://data.openlinksw.com/oplweb/license/UDALTODBCRelease10LicenseWKSSVR-anyos-sqlite-workgroup-2026-12#this> a schema:Product,
+        oplic:ExpiringLicense,
+        oplic:ProductLicense,
+        oplic:UDASTLiteLicense ;
+    schema:comment "Software License: Workgroup License (1 year duration, unrestricted CPU cores, 10 sessions) for Lite Edition (Release 10.x) ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    schema:description "Workgroup License for Lite Edition (Release 10.x) ODBC Driver for SQLite for installation on one (1) host without CPU core restrictions, running a Workstation- or Server-class Operating System. Allows ten (10) concurrent ODBC sessions from licensed host, and is transferable across hosts running supported operating systems, with 1 year duration."@en ;
+    schema:image <https://uda.openlinksw.com/images/udast-dualappdbserver-license.png> ;
+    schema:model <http://data.openlinksw.com/oplweb/product/odbc-sqlite-st#this> ;
+    schema:name "Software License: Workgroup License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    oplic:hasDuration <http://data.openlinksw.com/oplweb/license/License-Duration#annual> ;
+    oplic:hasLicenseCode "sqlite_lt"^^xsd:string ;
+    oplic:hasLicenseFileName "sqlite_lt.lic"^^xsd:string ;
+    oplic:hasMaximumProcessorCores "0"^^xsd:int ;
+    oplic:hasSessions "10"^^xsd:int ;
+    oplic:maxNetworkInstance "1"^^xsd:int ;
+    oplic:partOf <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12#this> ;
+    oplic:productLicenseOf <http://data.openlinksw.com/oplweb/product_release/UDASingleTierLiteEditionODBCRelease10SQLite#this> ;
+    oplic:serialNumberBroadcast "1"^^xsd:int ;
+    oplsof:hasDataAccessProtocolScope oplsof:DataAccessODBC ;
+    oplsof:hasOperatingSystemFamily oplsof:OSFamilyAny ;
+    oplsof:hasOperatingSystemType oplsof:serverWorkstationOS ;
+    skos:altLabel "Workgroup License"@en ;
+    skos:prefLabel "Software License: Workgroup License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    wdrs:describedby <> .
+
+<http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12-retail-price#this> a schema:UnitPriceSpecification,
+        offers:RetailPriceSpecification ;
+    schema:name "Software Software License Retail Price Specification: Personal Software License Retail Price Specification for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    schema:price 99.99 ;
+    schema:priceCurrency "USD"^^xsd:string ;
+    schema:validFrom "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:validThrough "2027-12-31T23:59:59+00:00"^^xsd:dateTime ;
+    wdrs:describedby <> .
+
+<http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12-special-price#this> a schema:UnitPriceSpecification,
+        offers:SpecialUnitPriceSpecification,
+        offers:UDALiteSpecialUnitPriceSpecification ;
+    schema:name "Software License Special Price Specification: Personal License Special Price Specification for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    schema:price 49.99 ;
+    schema:priceCurrency "USD"^^xsd:string ;
+    schema:validFrom "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:validThrough "2027-12-31T23:59:59+00:00"^^xsd:dateTime ;
+    offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12-retail-price#this> ;
+    wdrs:describedby <> .
+
+<http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12-retail-price#this> a schema:UnitPriceSpecification,
+        offers:RetailPriceSpecification ;
+    schema:name "Software Software License Retail Price Specification: Workgroup Software License Retail Price Specification for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    schema:price 524.99 ;
+    schema:priceCurrency "USD"^^xsd:string ;
+    schema:validFrom "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:validThrough "2027-12-31T23:59:59+00:00"^^xsd:dateTime ;
+    wdrs:describedby <> .
+
+<http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12-special-price#this> a schema:UnitPriceSpecification,
+        offers:SpecialUnitPriceSpecification,
+        offers:UDALiteSpecialUnitPriceSpecification ;
+    schema:name "Software License Special Price Specification: Workgroup License Special Price Specification for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    schema:price 99.99 ;
+    schema:priceCurrency "USD"^^xsd:string ;
+    schema:validFrom "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:validThrough "2027-12-31T23:59:59+00:00"^^xsd:dateTime ;
+    offers:hasRetailPriceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12-retail-price#this> ;
+    wdrs:describedby <> .
+
+<http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12#this> a schema:Offer,
+        offers:UDALiteOffer,
+        offers:UDALiteSpecialOffer ;
+    gr:businessFunction gr:Sell ;
+    schema:category "personal"@en ;
+    schema:comment "Software License: Personal License (1 year duration, unrestricted CPU cores, 5 sessions) for Lite Edition (Release 10.x) ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    schema:description "Software License Offer: Personal License (1 year duration, unrestricted CPU cores, 5 sessions) for Lite Edition (Release 10.x) ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    schema:image <https://uda.openlinksw.com/images/udast-basicworkstation-license.png> ;
+    schema:itemOffered <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease10LicenseWKS-anyos-sqlite-personal-2026-12#this> ;
+    schema:mainEntityOfPage <http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12%23this&type=buy&mode=u>,
+        <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12%23this> ;
+    schema:name "Software License Offer: Personal License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12%23this> ;
+    schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12-special-price#this> ;
+    schema:url <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12> ;
+    schema:validFrom "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:validThrough "2027-12-31T23:59:59+00:00"^^xsd:dateTime ;
+    oplic:hasBuyService <http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKS-anyos-odbc-sqlite-personal-2026-12%23this&type=buy&mode=u> ;
+    offers:offerNumber "UDALT-WKS-anyos-odbc-sqlite-personal-2026-12"^^xsd:string ;
+    skos:prefLabel "Software License: Personal License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation-class Operating System."@en ;
+    skos:related <http://data.openlinksw.com/oplweb/product/odbc-sqlite-st#this> ;
+    wdrs:describedby <> .
+
+<http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12#this> a schema:Offer,
+        offers:UDALiteOffer,
+        offers:UDALiteSpecialOffer ;
+    gr:businessFunction gr:Sell ;
+    schema:category "workgroup"@en ;
+    schema:comment "Software License: Workgroup License (1 year duration, unrestricted CPU cores, 10 sessions) for Lite Edition (Release 10.x) ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    schema:description "Software License Offer: Workgroup License (1 year duration, unrestricted CPU cores, 10 sessions) for Lite Edition (Release 10.x) ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    schema:image <https://uda.openlinksw.com/images/udast-dualappdbserver-license.png> ;
+    schema:itemOffered <http://data.openlinksw.com/oplweb/license/UDALTODBCRelease10LicenseWKSSVR-anyos-sqlite-workgroup-2026-12#this> ;
+    schema:mainEntityOfPage <http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12%23this&type=buy&mode=u>,
+        <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12%23this> ;
+    schema:name "Software License Offer: Workgroup License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    schema:potentialAction <https://shop.openlinksw.com/cart.vsp?command=add&item=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12%23this> ;
+    schema:priceSpecification <http://data.openlinksw.com/oplweb/offer-unitprice/UnitPriceSpecification-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12-special-price#this> ;
+    schema:url <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12> ;
+    schema:validFrom "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:validThrough "2027-12-31T23:59:59+00:00"^^xsd:dateTime ;
+    oplic:hasBuyService <http://uda.openlinksw.com/offers/order?uri=http%3A%2F%2Fdata.openlinksw.com%2Foplweb%2Foffer%2FOffer-UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12%23this&type=buy&mode=u> ;
+    offers:offerNumber "UDALT-WKSSVR-anyos-odbc-sqlite-workgroup-2026-12"^^xsd:string ;
+    skos:prefLabel "Software License: Workgroup License for UDA 10.x Lite Edition ODBC Driver for SQLite for deployment on any supported Workstation- or Server-class Operating System."@en ;
+    skos:related <http://data.openlinksw.com/oplweb/product/odbc-sqlite-st#this> ;
+    wdrs:describedby <> .
+
+<> a schema:CreativeWork ;
+    schema:author <http://www.openlinksw.com/#this> ;
+    schema:dateModified "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:datePublished "2026-12-02T00:00:00+00:00"^^xsd:dateTime ;
+    schema:description "Personal and Workgroup license offers for the OpenLink Single-Tier (Lite Edition) ODBC Driver for SQLite, Release 10.x, generated from the live PostgreSQL Lite offers of 2024-02 (same terms and prices), valid 2026-12-02 to 2027-12-31." ;
+    schema:isBasedOn <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKS-anyos-odbc-postgres-personal-2024-02#this>,
+        <http://data.openlinksw.com/oplweb/offer/Offer-UDALT-WKSSVR-anyos-odbc-postgres-workgroup-2024-02#this> ;
+    schema:name "UDA 10.x Lite Edition ODBC Driver for SQLite: Offers, Licenses and Prices"^^xsd:string ;
+    schema:publisher <http://www.openlinksw.com/#this> .
+
